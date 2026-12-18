@@ -1,0 +1,8 @@
+{
+  "name": "Sunflower",
+  "description": "Sunflower — Complete Restaurant Management Platform for Shirpur, Dhule featuring online ordering, QR table dining, table reservations, Manager analytics, and real-time Kitchen display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
